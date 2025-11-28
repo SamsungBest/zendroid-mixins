@@ -319,6 +319,7 @@ $(foreach v,$(BOARD_DTB_VARIANTS),$(eval $(call board_dtb_per_variant,$(v))))
 {{/build_dtbs}}
 
 ifneq ($(BASE_LTS2024_ANDROID_KERNEL), true)
+ifneq ($(BASE_LINUX_INTEL_LTS2024_KERNEL), true)
 {{#i915_ag_mods_version}}
 
 I915_AG_ADDITIONS_PATH := ../modules/intel-gpu-i915-backports
@@ -336,6 +337,7 @@ $(I915_AG_MODS_TARGET): $(LOCAL_KERNEL)
 $(LOCAL_KERNEL_PATH)/copy_modules: $(I915_AG_MODS_TARGET)
 
 {{/i915_ag_mods_version}}
+endif
 endif
 
 # Add a kernel target, so "make kernel" will build the kernel
