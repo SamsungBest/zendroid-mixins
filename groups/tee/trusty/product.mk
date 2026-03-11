@@ -5,7 +5,7 @@ PRODUCT_PACKAGES += \
 	libinteltrustystorage \
 	libinteltrustystorageinterface \
 	android.hardware.gatekeeper-service.trusty \
-	android.hardware.security.keymint-service.trusty \
+	android.hardware.security.keymint-service.rust.trusty \
 	keybox_provisioning \
 	RemoteProvisioner \
 	rpmb_dev
