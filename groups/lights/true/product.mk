@@ -2,6 +2,4 @@
 BOARD_SEPOLICY_DIRS += \
     $(INTEL_PATH_SEPOLICY)/light
 
-PRODUCT_PACKAGES += lights.$(TARGET_BOARD_PLATFORM) \
-    android.hardware.lights-service.example
-
+PRODUCT_PACKAGES += android.hardware.lights-service.intel
