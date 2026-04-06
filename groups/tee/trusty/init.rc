@@ -10,5 +10,7 @@ service keyboxd /vendor/bin/keybox_provisioning -d /dev/trusty-ipc-dev0 -p /dev/
     oneshot
 
 on post-fs
+    # Restore SELinux labels on teedata partition after formattable creates ext4
+    restorecon_recursive /mnt/vendor/persist
     wait_for_prop vendor.modules.trusty.ready true
     chmod 666 /dev/trusty-ipc-dev0
