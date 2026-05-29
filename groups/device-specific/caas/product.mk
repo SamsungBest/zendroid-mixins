@@ -17,6 +17,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += vndservicemanager
 
+PRODUCT_PACKAGES += SystemUpdaterSample
+
 # PRODUCT_PACKAGES += androidx.window.extensions \
 		    androidx.window.sidecar
 
