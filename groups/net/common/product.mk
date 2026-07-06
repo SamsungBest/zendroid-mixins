@@ -1,2 +1,1 @@
-PRODUCT_PACKAGES += \
-    NetworkConfigOverlay 
+# NetworkConfigOverlay removed to use NetworkStack module defaults
