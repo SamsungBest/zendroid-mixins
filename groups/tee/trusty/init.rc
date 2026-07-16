@@ -1,6 +1,21 @@
 on post-fs-data
     mkdir /data/vendor/securestorage 0700 system system
 
+# Attestation IDs Auto-Provisioning Service
+# Runs ONCE on first boot after fresh flash
+service vendor.attestation-provision /vendor/bin/auto_provision_attestation.sh
+    class late_start
+    user root
+    group root system drmrpc
+    seclabel u:r:set_attestation_ids:s0
+    disabled
+    oneshot
+
+# Trigger provisioning only if NOT already provisioned
+# This runs on every boot but the service only starts if property is empty
+on property:sys.boot_completed=1 && property:persist.vendor.attestation.done=""
+    start vendor.attestation-provision
+
 on boot
     start keyboxd
 

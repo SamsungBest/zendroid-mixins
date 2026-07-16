@@ -6,6 +6,7 @@ PRODUCT_PACKAGES += \
 	libinteltrustystorageinterface \
 	android.hardware.gatekeeper-service.trusty \
 	android.hardware.security.keymint-service.rust.trusty \
+	trusty_keymaster_set_attestation_ids \
 	keybox_provisioning \
 	RemoteProvisioner \
 	rpmb_dev
@@ -23,5 +24,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
 	ro.hardware.keystore=trusty
 
 PRODUCT_COPY_FILES += \
-	frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:vendor/etc/permissions/android.hardware.keystore.app_attest_key.xml
+	frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:vendor/etc/permissions/android.hardware.keystore.app_attest_key.xml \
+	$(LOCAL_PATH)/{{_extra_dir}}/auto_provision_attestation.sh:$(TARGET_COPY_OUT_VENDOR)/bin/auto_provision_attestation.sh
 
