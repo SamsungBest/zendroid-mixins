@@ -1,2 +1,4 @@
 BOARD_USES_RECOVERY_AS_BOOT := true
+ifneq ($(TARGET_BUILD_VARIANT),user)
 BOARD_FLASHFILES += $(PRODUCT_OUT)/boot-debug.img
+endif
