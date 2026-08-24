@@ -9,6 +9,7 @@ PRODUCT_COPY_FILES += \
 {{#treble}}
     $(LOCAL_PATH)/init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.$(TARGET_PRODUCT).rc \
     $(LOCAL_PATH)/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc \
+    $(LOCAL_PATH)/init.avf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.avf.rc \
 {{/treble}}
 {{^treble}}
     $(LOCAL_PATH)/init.rc:root/init.$(TARGET_PRODUCT).rc \
@@ -18,6 +19,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += vndservicemanager
 
 PRODUCT_PACKAGES += SystemUpdaterSample
+
+# AVF (Android Virtualization Framework) - enable full APEX with vm CLI, crosvm, virtualizationservice
+$(call inherit-product, packages/modules/Virtualization/apex/product_packages.mk)
+PRODUCT_PACKAGES += com.android.virt
 
 # PRODUCT_PACKAGES += androidx.window.extensions \
 		    androidx.window.sidecar

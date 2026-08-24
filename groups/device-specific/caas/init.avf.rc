@@ -1,0 +1,8 @@
+# AVF Hypervisor properties for VirtualizationService
+# These tell virtmgr that KVM-based VMs are supported on this device.
+# Must run in early-init before virtualizationservice starts.
+
+on early-init
+    setprop ro.boot.hypervisor.vm.supported 1
+    setprop ro.boot.hypervisor.protected_vm.supported 0
+    setprop ro.boot.hypervisor.version kvm

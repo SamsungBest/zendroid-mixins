@@ -10,6 +10,13 @@ BOARD_KERNEL_CMDLINE += \
 	reboot=a,e,p,t,f \
 	loop.max_part=7
 
+# AVF: Set hypervisor properties in bootconfig for VirtualizationService
+ifeq ($(BOOTCONFIG_ENABLE), true)
+BOARD_BOOTCONFIG += androidboot.hypervisor.vm.supported=1
+BOARD_BOOTCONFIG += androidboot.hypervisor.protected_vm.supported=0
+BOARD_BOOTCONFIG += androidboot.hypervisor.version=kvm
+endif
+
 BOARD_FLASHFILES += ${TARGET_DEVICE_DIR}/bldr_utils.img:bldr_utils.img
 BOARD_FLASHFILES += $(PRODUCT_OUT)/LICENSE
 BOARD_FLASHFILES += $(PRODUCT_OUT)/scripts/start_flash_usb.sh
