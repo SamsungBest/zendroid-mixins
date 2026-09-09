@@ -10,11 +10,15 @@ BOARD_KERNEL_CMDLINE += \
 	reboot=a,e,p,t,f \
 	loop.max_part=7
 
-# AVF: Set hypervisor properties in bootconfig for VirtualizationService
+# AVF: Set hypervisor properties in bootconfig for VirtualizationService.
+# Configurable via ENABLE_AVF (default: enabled). Mutually exclusive with Trusty.
+ENABLE_AVF ?= true
+ifeq ($(ENABLE_AVF),true)
 ifeq ($(BOOTCONFIG_ENABLE), true)
 BOARD_BOOTCONFIG += androidboot.hypervisor.vm.supported=1
 BOARD_BOOTCONFIG += androidboot.hypervisor.protected_vm.supported=0
 BOARD_BOOTCONFIG += androidboot.hypervisor.version=kvm
+endif
 endif
 
 BOARD_FLASHFILES += ${TARGET_DEVICE_DIR}/bldr_utils.img:bldr_utils.img

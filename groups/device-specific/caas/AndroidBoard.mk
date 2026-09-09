@@ -3,6 +3,17 @@ KERNEL_DIFFCONFIG += $(KERNEL_VIRT_DIFFCONFIG)
 KERNEL_CAAS_DIFFCONFIG = $(wildcard $(KERNEL_CONFIG_PATH)/caas_diffconfig)
 KERNEL_DIFFCONFIG += $(KERNEL_CAAS_DIFFCONFIG)
 
+# AVF Layer 1 (kernel-level gating). When ENABLE_AVF=false, append a diffconfig
+# that unsets CONFIG_KVM so the built kernel has no /dev/kvm and cannot launch
+# VMs. This makes ENABLE_AVF=false disable AVF at the KERNEL level, not just in
+# userspace. Appended last so it overrides CONFIG_KVM=y from the base defconfig.
+# Mutually exclusive with Trusty (IKGT), which blocks KVM at the hypervisor level.
+ENABLE_AVF ?= true
+ifeq ($(ENABLE_AVF),false)
+KERNEL_AVF_DISABLE_DIFFCONFIG = $(wildcard $(KERNEL_CONFIG_PATH)/avf_disable_diffconfig)
+KERNEL_DIFFCONFIG += $(KERNEL_AVF_DISABLE_DIFFCONFIG)
+endif
+
 # Specify /dev/mmcblk0 size here
 BOARD_MMC_SIZE = 15335424K
 

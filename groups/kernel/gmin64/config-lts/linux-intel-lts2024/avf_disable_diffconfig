@@ -1,0 +1,11 @@
+# AVF Layer 1 kernel-level disable fragment.
+# Applied ONLY when ENABLE_AVF=false (see device-specific/caas/AndroidBoard.mk).
+# Removes KVM hypervisor support from the kernel so that /dev/kvm is not created
+# and no virtual machine can be launched - disabling AVF at the KERNEL level, not
+# just userspace. These lines are concatenated AFTER the base x86_64_defconfig, so
+# they override CONFIG_KVM*=y (last value wins under "make olddefconfig").
+# Disabling CONFIG_KVM cascades: KVM_X86, KVM_INTEL and all KVM_* helpers are
+# dropped automatically by Kconfig dependency resolution.
+# CONFIG_KVM_INTEL is not set
+# CONFIG_KVM_AMD is not set
+# CONFIG_KVM is not set
