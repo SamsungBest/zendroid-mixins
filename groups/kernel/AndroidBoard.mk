@@ -201,9 +201,10 @@ $(PRODUCT_OUT)/vendor.img: $(LOCAL_KERNEL_PATH)/copy_modules
 {{/modules_in_bootimg}}
 
 # Copy modules in directory pointed by $(KERNEL_MODULES_ROOT)
-# First copy modules keeping directory hierarchy lib/modules/`uname-r`for libkmod
-# Second, create flat hierarchy for insmod linking to previous hierarchy
-$(LOCAL_KERNEL_PATH)/copy_modules: $(LOCAL_KERNEL)
+# Android libmodprobe opens both indexes and .ko files with O_NOFOLLOW.
+# Keep both layouts as regular files so the flat insmod and versioned modprobe paths work.
+# Keep a versioned directory hierarchy for modprobe and flat copies for insmod.
+$(LOCAL_KERNEL_PATH)/copy_modules: $(LOCAL_KERNEL) $(TARGET_DEVICE_DIR)/AndroidBoard.mk
 	@echo Copy modules from $(LOCAL_KERNEL_PATH)/lib/modules/$(KERNELRELEASE) into $(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)
 ifneq ($(TARGET_PREBUILT_KERNEL), true)
 	$(hide) rm -rf $(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)
@@ -212,7 +213,7 @@ ifneq ($(TARGET_PREBUILT_KERNEL), true)
 	$(hide) cd $(LOCAL_KERNEL_PATH)/lib/modules/$(KERNELRELEASE) && for f in `find . -name '*.ko' -or -name 'modules.*'`; do \
 		cp $$f $(PWD)/$(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)/$$(basename $$f) || exit 1; \
 		mkdir -p $(PWD)/$(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)/$(KERNELRELEASE)/$$(dirname $$f) ; \
-		ln -s /$(KERNEL_MODULES_ROOT_PATH)/$$(basename $$f) $(PWD)/$(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)/$(KERNELRELEASE)/$$f || exit 1; \
+		cp $$f $(PWD)/$(PRODUCT_OUT)/$(KERNEL_MODULES_ROOT)/$(KERNELRELEASE)/$$f || exit 1; \
 		done
 endif
 	$(hide) cd $(LOCAL_KERNEL_PATH)/lib/modules/$(KERNELRELEASE) && for f in `find . -name 'compat.ko'`; do \
@@ -354,5 +355,3 @@ endif
 # Add a kernel target, so "make kernel" will build the kernel
 .PHONY: kernel
 kernel: $(LOCAL_KERNEL_PATH)/copy_modules $(PRODUCT_OUT)/kernel
-
-
