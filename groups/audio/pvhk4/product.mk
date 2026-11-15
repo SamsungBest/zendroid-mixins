@@ -1,0 +1,76 @@
+TARGET_BOARD_PLATFORM := celadon
+
+# The vendor toolbox supplies /vendor/bin/modprobe and its dependency parser.
+PRODUCT_PACKAGES += toolbox_vendor
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/extra_files/audio/load_sof_audio.sh:$(TARGET_COPY_OUT_VENDOR)/bin/load_sof_audio.sh
+
+# Tinyalsa
+PRODUCT_PACKAGES_DEBUG += \
+    tinymix \
+    tinyplay \
+    tinycap \
+    tinypcminfo \
+    tinyprobe
+
+# Audio HALs
+PRODUCT_PACKAGES += meta.package.audio
+
+# Sound Trigger HAL
+PRODUCT_PACKAGES += \
+       sound_trigger.primary.$(TARGET_BOARD_PLATFORM)
+
+# Audio Primary HAL
+PRODUCT_PACKAGES += \
+       audio.primary.$(TARGET_BOARD_PLATFORM)
+
+# Extended Audio HALs
+PRODUCT_PACKAGES += \
+    audio.r_submix.default \
+    audio.usb.default \
+    audio.usb.$(TARGET_BOARD_PLATFORM) \
+    audio.hdmi.$(TARGET_BOARD_PLATFORM) \
+    audio_policy.default.so \
+    audio_configuration_files
+
+# Bluetooth Auido HAL
+PRODUCT_PACKAGES += \
+    audio.bluetooth.default
+
+# Audio HAL
+PRODUCT_PACKAGES += \
+    com.android.hardware.audio
+
+#Audio policy engine configuration files
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/default/policy/audio_policy_criteria.conf:vendor/etc/audio_policy_criteria.conf
+
+# Vendor audio configuration files
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/default/policy/audio_policy_configuration.xml:vendor/etc/audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/a2dp_audio_policy_configuration.xml:vendor/etc/a2dp_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/bluetooth_audio_policy_configuration_7_0.xml:vendor/etc/bluetooth_audio_policy_configuration_7_0.xml \
+    $(LOCAL_PATH)/audio/default/policy/a2dp_in_audio_policy_configuration_7_0.xml:vendor/etc/a2dp_in_audio_policy_configuration_7_0.xml \
+    $(LOCAL_PATH)/audio/default/policy/r_submix_audio_policy_configuration.xml:vendor/etc/r_submix_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/usb_audio_policy_configuration.xml:vendor/etc/usb_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/audio_policy_volumes.xml:vendor/etc/audio_policy_volumes.xml \
+    $(LOCAL_PATH)/audio/default/policy/default_volume_tables.xml:vendor/etc/default_volume_tables.xml \
+    $(LOCAL_PATH)/audio/default/effect/audio_effects.xml:vendor/etc/audio_effects.xml \
+    $(LOCAL_PATH)/audio/default/effect/audio_effects_config.xml:vendor/etc/audio_effects_config.xml
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/default/mixer_paths_0.xml:vendor/etc/mixer_paths_0.xml \
+    $(LOCAL_PATH)/audio/default/mixer_paths_usb.xml:vendor/etc/mixer_paths_usb.xml
+
+#fallback
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/default/policy/fallback/audio_policy_configuration_generic.xml:system/etc/audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/fallback/primary_audio_policy_configuration.xml:system/etc/primary_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/fallback/r_submix_audio_policy_configuration.xml:system/etc/r_submix_audio_policy_configuration.xml \
+    $(LOCAL_PATH)/audio/default/policy/fallback/audio_policy_volumes.xml:system/etc/audio_policy_volumes.xml \
+    $(LOCAL_PATH)/audio/default/policy/fallback/default_volume_tables.xml:system/etc/default_volume_tables.xml
+
+
+PRODUCT_PROPERTY_OVERRIDES += audio.safemedia.bypass=true
+
+PRODUCT_PACKAGE_OVERLAYS += $(INTEL_PATH_COMMON)/audio/overlay-car-legacy

@@ -1,0 +1,488 @@
+sof-ipc4-lib-v2.12	./lnl/community/drc.llext
+sof-ipc4-lib-v2.12	./lnl/intel-signed/drc.llext
+sof-ipc4-tplg-v2.12	./sof-adl-cs42l43-l0-cs35l56-l23.tplg
+sof-ipc4-tplg-v2.12	./sof-adl-rt711-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-adl-rt711-l0-rt1308-l12-rt715-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-adl-rt711-l0-rt1316-l12-rt714-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-adl-rt711-l0-rt1316-l13-rt714-l2.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-cs42l43-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-cs42l43-l0-cs35l56-l2.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-cs42l43-l0-cs35l56-l23.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-cs42l43-l2.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-cs42l43-l2-cs35l56-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-arl-rt722-l0_rt1320-l2.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace1-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace1-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace1-idisp-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace1-idisp-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace3-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace3-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace3-idisp-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-ace3-idisp-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-cavs25-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-cavs25-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-cavs25-idisp-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-cavs25-idisp-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-idisp.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-idisp-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-hda-generic-idisp-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-cs42l43-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-cs42l43-l0-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-cs42l43-l0-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-cs42l43-l0-cs35l56-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-cs42l43-l0-cs35l56-l23.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt711-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt711-l0-rt1316-l23-rt714-l1.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt712-l2-rt1320-l1.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt712-l2-rt1712-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt713-l0-rt1318-l1-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt713-l2-rt1320-l13.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt722-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-lnl-rt1318-l12-rt714-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-cs35l56-l01-fb8.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-cs42l43-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-cs42l43-l0-cs35l56-l12.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-cs42l43-l0-cs35l56-l23.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-cs42l43-l3-cs35l56-l01-spkagg.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-es83x6-ssp1.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-es83x6-ssp1-hdmi-ssp02.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-hdmi-ssp02.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682-google-aec.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682-ssp2-ssp0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682-ssp2-ssp0-2ch-pdm1.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682-ssp2-ssp0-2ch-pdm1-google-aec.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-max98357a-rt5682-ssp2-ssp0-google-aec.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt711-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt711-l0-rt1316-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt711-l0-rt1316-l3-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt711-l0-rt1316-l3-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt711-l0-rt1316-l23-rt714-l1.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt712-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt712-l0-2ch.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt712-l0-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt712-l0-rt1712-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt712-vb-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt713-l0-rt1316-l12.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt713-l0-rt1316-l12-rt1713-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt713-l0-rt1318-l1-rt1713-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt713-l0-rt1318-l12-rt1713-l3.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt722-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt1019-rt5682.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt1318-l12-rt714-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt5650.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt5650-dts.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-rt5650-dts-google-aec.tplg
+sof-ipc4-tplg-v2.12	./sof-mtl-sdw-cs42l42-l0-max98363-l2.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt712-l2-rt1320-l1.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt713-l2-rt1320-l13.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt721.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt721-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt722.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt722-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt722-96k.tplg
+sof-ipc4-tplg-v2.12	./sof-ptl-rt722-192k.tplg
+sof-ipc4-tplg-v2.12	./sof-rpl-cs42l43-l0.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-cs35l56-l01-fb8.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-cs42l43-l3-cs35l56-l01.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-rt711-rt1308-4ch.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-rt711-rt1308-rt715.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-rt711-rt1316-rt714.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-rt712.tplg
+sof-ipc4-tplg-v2.12	./sof-tgl-rt715-rt711-rt1308-mono.tplg
+sof-ipc4-tplg-v2.12.1	./sof-lnl-cs42l43-l0-cs35l56-l3-2ch.tplg
+sof-ipc4-tplg-v2.12.1	./sof-lnl-cs42l43-l0-cs35l56-l23-2ch.tplg
+sof-ipc4-tplg-v2.12.1	./sof-lnl-cs42l43-l0-cs35l56-l23-4ch.tplg
+sof-ipc4-tplg-v2.12.1	./sof-lnl-cs42l43-l2-cs35l56x6-l13.tplg
+sof-ipc4-v2.12	./adl-n/intel-signed/sof-adl-n.ri
+sof-ipc4-v2.12	./adl-s/intel-signed/sof-adl-s.ri
+sof-ipc4-v2.12	./adl/intel-signed/sof-adl.ri
+sof-ipc4-v2.12	./arl-s/intel-signed/sof-arl-s.ri
+sof-ipc4-v2.12	./lnl/community/sof-lnl.ri
+sof-ipc4-v2.12	./lnl/intel-signed/sof-lnl.ri
+sof-ipc4-v2.12	./mtl/community/sof-mtl.ri
+sof-ipc4-v2.12	./mtl/intel-signed/sof-mtl.ri
+sof-ipc4-v2.12	./rpl-s/intel-signed/sof-rpl-s.ri
+sof-ipc4-v2.12	./rpl/intel-signed/sof-rpl.ri
+sof-ipc4-v2.12	./tgl-h/community/sof-tgl-h.ri
+sof-ipc4-v2.12	./tgl-h/intel-signed/sof-tgl-h.ri
+sof-ipc4-v2.12	./tgl/community/sof-tgl.ri
+sof-ipc4-v2.12	./tgl/intel-signed/sof-tgl.ri
+sof-tplg-v2.2.1	./sof-acp.tplg
+sof-tplg-v2.2.1	./sof-adl-cs35l41.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682-2way.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682-4ch.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682-rtnr.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682-waves.tplg
+sof-tplg-v2.2.1	./sof-adl-max98357a-rt5682-waves-2way.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-nau8825.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-rt5682.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-rt5682-2way.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-rt5682-4ch.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-rt5682-rtnr.tplg
+sof-tplg-v2.2.1	./sof-adl-max98360a-rt5682-waves.tplg
+sof-tplg-v2.2.1	./sof-adl-max98373-nau8825.tplg
+sof-tplg-v2.2.1	./sof-adl-max98373-nau8825-dts.tplg
+sof-tplg-v2.2.1	./sof-adl-max98390-rt5682.tplg
+sof-tplg-v2.2.1	./sof-adl-max98390-rt5682-google-aec.tplg
+sof-tplg-v2.2.1	./sof-adl-max98390-rt5682-rtnr.tplg
+sof-tplg-v2.2.1	./sof-adl-max98390-ssp2-rt5682-ssp0.tplg
+sof-tplg-v2.2.1	./sof-adl-nau8825.tplg
+sof-tplg-v2.2.1	./sof-adl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-adl-nocodec-ci.tplg
+sof-tplg-v2.2.1	./sof-adl-rt711-l0-rt1316-l3-2ch.tplg
+sof-tplg-v2.2.1	./sof-adl-rt711-l2-rt1316-l01.tplg
+sof-tplg-v2.2.1	./sof-adl-rt711-l2-rt1316-l01-rt714-l3.tplg
+sof-tplg-v2.2.1	./sof-adl-rt1019-nau8825.tplg
+sof-tplg-v2.2.1	./sof-adl-rt1019-rt5682.tplg
+sof-tplg-v2.2.1	./sof-adl-rt5682.tplg
+sof-tplg-v2.2.1	./sof-adl-sdw-max98373-rt5682.tplg
+sof-tplg-v2.2.1	./sof-apl-da7219.tplg
+sof-tplg-v2.2.1	./sof-apl-demux-pcm512x.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic2ch-ssp5.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-dmic4ch-ssp5.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-ssp0.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-ssp1.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-ssp2.tplg
+sof-tplg-v2.2.1	./sof-apl-es8336-ssp5.tplg
+sof-tplg-v2.2.1	./sof-apl-keyword-detect.tplg
+sof-tplg-v2.2.1	./sof-apl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-apl-nocodec-ci.tplg
+sof-tplg-v2.2.1	./sof-apl-pcm512x.tplg
+sof-tplg-v2.2.1	./sof-apl-pcm512x-master.tplg
+sof-tplg-v2.2.1	./sof-apl-pcm512x-master-44100.tplg
+sof-tplg-v2.2.1	./sof-apl-rt298.tplg
+sof-tplg-v2.2.1	./sof-apl-tdf8532.tplg
+sof-tplg-v2.2.1	./sof-apl-wm8804.tplg
+sof-tplg-v2.2.1	./sof-bdw-nocodec.tplg
+sof-tplg-v2.2.1	./sof-bdw-rt286.tplg
+sof-tplg-v2.2.1	./sof-bdw-rt5640.tplg
+sof-tplg-v2.2.1	./sof-bdw-rt5677.tplg
+sof-tplg-v2.2.1	./sof-byt-cx2072x.tplg
+sof-tplg-v2.2.1	./sof-byt-cx2072x-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-da7213.tplg
+sof-tplg-v2.2.1	./sof-byt-da7213-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-es8316.tplg
+sof-tplg-v2.2.1	./sof-byt-es8316-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-max98090.tplg
+sof-tplg-v2.2.1	./sof-byt-nocodec.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5640.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5640-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5645.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5645-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5651.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5651-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5670.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5670-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5682.tplg
+sof-tplg-v2.2.1	./sof-byt-rt5682-ssp0.tplg
+sof-tplg-v2.2.1	./sof-byt-wm5102-ssp0.tplg
+sof-tplg-v2.2.1	./sof-cht-cx2072x.tplg
+sof-tplg-v2.2.1	./sof-cht-da7213.tplg
+sof-tplg-v2.2.1	./sof-cht-es8316.tplg
+sof-tplg-v2.2.1	./sof-cht-max98090.tplg
+sof-tplg-v2.2.1	./sof-cht-nau8824.tplg
+sof-tplg-v2.2.1	./sof-cht-nocodec.tplg
+sof-tplg-v2.2.1	./sof-cht-rt5640.tplg
+sof-tplg-v2.2.1	./sof-cht-rt5645.tplg
+sof-tplg-v2.2.1	./sof-cht-rt5651.tplg
+sof-tplg-v2.2.1	./sof-cht-rt5670.tplg
+sof-tplg-v2.2.1	./sof-cht-rt5682.tplg
+sof-tplg-v2.2.1	./sof-cml-da7219-max98357a.tplg
+sof-tplg-v2.2.1	./sof-cml-da7219-max98390.tplg
+sof-tplg-v2.2.1	./sof-cml-demux-rt5682.tplg
+sof-tplg-v2.2.1	./sof-cml-demux-rt5682-max98357a.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-ssp0.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-ssp1.tplg
+sof-tplg-v2.2.1	./sof-cml-es8336-ssp2.tplg
+sof-tplg-v2.2.1	./sof-cml-nocodec.tplg
+sof-tplg-v2.2.1	./sof-cml-rt700.tplg
+sof-tplg-v2.2.1	./sof-cml-rt700-2ch.tplg
+sof-tplg-v2.2.1	./sof-cml-rt700-4ch.tplg
+sof-tplg-v2.2.1	./sof-cml-rt711-rt1308-mono-rt715.tplg
+sof-tplg-v2.2.1	./sof-cml-rt711-rt1308-rt715.tplg
+sof-tplg-v2.2.1	./sof-cml-rt1011-rt5682.tplg
+sof-tplg-v2.2.1	./sof-cml-rt5682.tplg
+sof-tplg-v2.2.1	./sof-cml-rt5682-kwd.tplg
+sof-tplg-v2.2.1	./sof-cml-rt5682-max98357a.tplg
+sof-tplg-v2.2.1	./sof-cnl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-cnl-rt274.tplg
+sof-tplg-v2.2.1	./sof-ehl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-ehl-rt5660.tplg
+sof-tplg-v2.2.1	./sof-ehl-rt5660-nohdmi.tplg
+sof-tplg-v2.2.1	./sof-glk-cs42l42.tplg
+sof-tplg-v2.2.1	./sof-glk-da7219.tplg
+sof-tplg-v2.2.1	./sof-glk-da7219-kwd.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic2ch-ssp5.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-dmic4ch-ssp5.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-ssp0.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-ssp1.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-ssp2.tplg
+sof-tplg-v2.2.1	./sof-glk-es8336-ssp5.tplg
+sof-tplg-v2.2.1	./sof-glk-nocodec.tplg
+sof-tplg-v2.2.1	./sof-glk-rt5682.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-1ch.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-1ch-pdm1.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-2ch-kwd.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-2ch-pdm1.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-3ch.tplg
+sof-tplg-v2.2.1	./sof-hda-generic-4ch-kwd.tplg
+sof-tplg-v2.2.1	./sof-icl-dmic-4ch.tplg
+sof-tplg-v2.2.1	./sof-icl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-icl-rt700.tplg
+sof-tplg-v2.2.1	./sof-icl-rt700-2ch.tplg
+sof-tplg-v2.2.1	./sof-icl-rt700-4ch.tplg
+sof-tplg-v2.2.1	./sof-icl-rt711-rt1308-rt715.tplg
+sof-tplg-v2.2.1	./sof-icl-rt5682.tplg
+sof-tplg-v2.2.1	./sof-icl-rt5682-kwd.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-compr-wm8960-mixer.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-drc-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-eq-fir-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-eq-iir-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-wm8904.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-wm8960-kwd.tplg
+sof-tplg-v2.2.1	./sof-imx8mp-wm8960-mixer.tplg
+sof-tplg-v2.2.1	./sof-imx8ulp-9x9-btsco.tplg
+sof-tplg-v2.2.1	./sof-imx8ulp-btsco.tplg
+sof-tplg-v2.2.1	./sof-imx8-compr-wm8960-mixer.tplg
+sof-tplg-v2.2.1	./sof-imx8-cs42888.tplg
+sof-tplg-v2.2.1	./sof-imx8-cs42888-mixer.tplg
+sof-tplg-v2.2.1	./sof-imx8-drc-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8-eq-fir-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8-eq-iir-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8-nocodec.tplg
+sof-tplg-v2.2.1	./sof-imx8-nocodec-sai.tplg
+sof-tplg-v2.2.1	./sof-imx8-wm8960.tplg
+sof-tplg-v2.2.1	./sof-imx8-wm8960-kwd.tplg
+sof-tplg-v2.2.1	./sof-imx8-wm8960-mixer.tplg
+sof-tplg-v2.2.1	./sof-jsl-cs42l42-mx98360a.tplg
+sof-tplg-v2.2.1	./sof-jsl-da7219.tplg
+sof-tplg-v2.2.1	./sof-jsl-da7219-mx98360a.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-ssp0.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-ssp1.tplg
+sof-tplg-v2.2.1	./sof-jsl-es8336-ssp2.tplg
+sof-tplg-v2.2.1	./sof-jsl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-mt8186-mt6366-da7219-max98357.tplg
+sof-tplg-v2.2.1	./sof-mt8186-mt6366-rt1019-rt5682s.tplg
+sof-tplg-v2.2.1	./sof-mt8195-mt6359-max98390-rt5682.tplg
+sof-tplg-v2.2.1	./sof-mt8195-mt6359-max98390-rt5682-google-aec-rtnr.tplg
+sof-tplg-v2.2.1	./sof-mt8195-mt6359-max98390-rt5682-rtnr.tplg
+sof-tplg-v2.2.1	./sof-mt8195-mt6359-rt1019-rt5682.tplg
+sof-tplg-v2.2.1	./sof-mt8195-mt6359-rt1019-rt5682-dts.tplg
+sof-tplg-v2.2.1	./sof-rn-rt5682-max98360.tplg
+sof-tplg-v2.2.1	./sof-rn-rt5682-rt1019.tplg
+sof-tplg-v2.2.1	./sof-rpl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-smart-amplifier-nocodec.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-ssp0.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-ssp1.tplg
+sof-tplg-v2.2.1	./sof-tgl-es8336-ssp2.tplg
+sof-tplg-v2.2.1	./sof-tgl-h-nocodec.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98357a-rt5682.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98357a-rt5682-pdm1.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98357a-rt5682-pdm1-drceq.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98357a-rt5682-pdm1-google-aec.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98357a-rt5682-rtnr.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98373-rt5682.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98373-rt5682-igonr.tplg
+sof-tplg-v2.2.1	./sof-tgl-max98373-rt5682-xperi.tplg
+sof-tplg-v2.2.1	./sof-tgl-nocodec.tplg
+sof-tplg-v2.2.1	./sof-tgl-nocodec-ci.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt711-4ch.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt711-l0-rt1316-l1-mono-rt714-l3.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt711-rt1308-2ch.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt711-rt1308-mono-rt715.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt1011-rt5682.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt5682-ssp0-max98373-ssp2.tplg
+sof-tplg-v2.2.1	./sof-tgl-rt5682-ssp0-max98373-ssp2-xperi.tplg
+sof-tplg-v2.2.1	./sof-tgl-sdw-max98373-rt5682.tplg
+sof-tplg-v2.2.1	./sof-whl-demux-rt5682.tplg
+sof-tplg-v2.2.1	./sof-whl-rt5682.tplg
+sof-tplg-v2.2.1	./sof-whl-rt5682-kwd.tplg
+sof-tplg-v2.2.3	./sof-adl-es8336-ssp1.tplg
+sof-tplg-v2.2.3	./sof-adl-es8336-ssp1-hdmi-ssp02.tplg
+sof-tplg-v2.2.3	./sof-adl-rt1015-nau8825.tplg
+sof-tplg-v2.2.3	./sof-adl-rt1316-l2-mono-rt714-l0.tplg
+sof-tplg-v2.2.3	./sof-adl-rt1316-l2-mono-rt714-l3.tplg
+sof-tplg-v2.2.3	./sof-adl-rt1316-l12-rt714-l0.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-ssp0.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-ssp1.tplg
+sof-tplg-v2.2.3	./sof-icl-es8336-ssp2.tplg
+sof-tplg-v2.2.4	./sof-adl-rt711-l0-rt1316-l2-2ch.tplg
+sof-tplg-v2.2.4	./sof-adl-rt711-l0-rt1316-l2-4ch.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic2ch-ssp0.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic2ch-ssp1.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic2ch-ssp2.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic4ch-ssp0.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic4ch-ssp1.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-dmic4ch-ssp2.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-ssp0.tplg
+sof-tplg-v2.2.5	./sof-adl-es8336-ssp2.tplg
+sof-tplg-v2.2.6	./sof-adl-nocodec-hdmi-ssp02.tplg
+sof-tplg-v2.2.6	./sof-adl-rt1316-l1-mono-rt714-l0.tplg
+sof-tplg-v2.2.6	./sof-tgl-nocodec-hdmi-ssp15.tplg
+sof-tplg-v2.2.6	./sof-tgl-rt1308-ssp2-hdmi-ssp15.tplg
+sof-tplg-v2.2.7	./sof-adl-max98360a-da7219.tplg
+sof-tplg-v2.2.7	./sof-adl-nau8318-nau8825.tplg
+sof-tplg-v2.2.7	./sof-adl-rt5650.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l0.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l0-rt1316-l12.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l0-rt1316-l12-rt714-l3.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l0-rt1318-l12.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l0-rt1318-l12-rt714-l3.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l2.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l2-rt1316-l01.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt711-l2-rt1316-l01-rt714-l3.tplg
+sof-tplg-v2.2.8	./sof-rpl-rt1316-l12-rt714-l0.tplg
+sof-tplg-v2.2.9	./sof-adl-es8336-ssp1-hdmi-ssp02-4ch.tplg
+sof-tplg-v2.2.9	./sof-adl-sdw-cs42l42-4ch.tplg
+sof-tplg-v2.2.11	./sof-adl-rt711.tplg
+sof-tplg-v2.2.11	./sof-hda-generic-4ch-bt.tplg
+sof-tplg-v2.2.11	./sof-jsl-rt5650.tplg
+sof-tplg-v2.2.11	./sof-jsl-rt5682.tplg
+sof-tplg-v2.2.11	./sof-jsl-rt5682-mx98360a.tplg
+sof-tplg-v2.2.11	./sof-jsl-rt5682-rt1015.tplg
+sof-tplg-v2.2.11	./sof-jsl-rt5682-rt1015-xperi.tplg
+sof-tplg-v2.2.11	./sof-rpl-rt711.tplg
+sof-tplg-v2.2.11	./sof-rpl-rt711-4ch.tplg
+sof-tplg-v2.2.13	./sof-adl-rt1316-l02-4ch.tplg
+sof-v2.2	./community/sof-apl.ri
+sof-v2.2	./community/sof-cnl.ri
+sof-v2.2	./community/sof-icl.ri
+sof-v2.2	./community/sof-jsl.ri
+sof-v2.2	./community/sof-tgl.ri
+sof-v2.2	./community/sof-tgl-h.ri
+sof-v2.2	./intel-signed/sof-adl.ri
+sof-v2.2	./intel-signed/sof-adl-n.ri
+sof-v2.2	./intel-signed/sof-adl-s.ri
+sof-v2.2	./intel-signed/sof-apl.ri
+sof-v2.2	./intel-signed/sof-cnl.ri
+sof-v2.2	./intel-signed/sof-ehl.ri
+sof-v2.2	./intel-signed/sof-icl.ri
+sof-v2.2	./intel-signed/sof-jsl.ri
+sof-v2.2	./intel-signed/sof-tgl.ri
+sof-v2.2	./intel-signed/sof-tgl-h.ri
+sof-v2.2	./sof-apl.ldc
+sof-v2.2	./sof-bdw.ldc
+sof-v2.2	./sof-bdw.ri
+sof-v2.2	./sof-byt.ldc
+sof-v2.2	./sof-byt.ri
+sof-v2.2	./sof-cht.ldc
+sof-v2.2	./sof-cht.ri
+sof-v2.2	./sof-cnl.ldc
+sof-v2.2	./sof-icl.ldc
+sof-v2.2	./sof-jsl.ldc
+sof-v2.2	./sof-tgl.ldc
+sof-v2.2	./sof-tgl-h.ldc
+tools-v2.2	./sof-logger
+tools-v2.12	./mtrace-reader.py
+tools-v2.12	./sof-ctl
+tools-v2.12	./sof-probes
+
+#   --- symbolic links ---
+
+sof-ipc4-lib-v2.12	./lnl/B36EE4DA-006F-47F9-A06D-FECBE2D8B6CE.bin -> intel-signed/B36EE4DA-006F-47F9-A06D-FECBE2D8B6CE.bin
+sof-ipc4-lib-v2.12	./lnl/community/B36EE4DA-006F-47F9-A06D-FECBE2D8B6CE.bin -> drc.llext
+sof-ipc4-lib-v2.12	./lnl/intel-signed/B36EE4DA-006F-47F9-A06D-FECBE2D8B6CE.bin -> drc.llext
+sof-ipc4-v2.12	./adl-n/community/sof-adl-n.ri -> ../../tgl/community/sof-tgl.ri
+sof-ipc4-v2.12	./adl-n/sof-adl-n.ri -> intel-signed/sof-adl-n.ri
+sof-ipc4-v2.12	./adl-s/community/sof-adl-s.ri -> ../../tgl-h/community/sof-tgl-h.ri
+sof-ipc4-v2.12	./adl-s/sof-adl-s.ri -> intel-signed/sof-adl-s.ri
+sof-ipc4-v2.12	./adl/community/sof-adl.ri -> ../../tgl/community/sof-tgl.ri
+sof-ipc4-v2.12	./adl/sof-adl.ri -> intel-signed/sof-adl.ri
+sof-ipc4-v2.12	./arl-s/community/sof-arl-s.ri -> ../../mtl/community/sof-mtl.ri
+sof-ipc4-v2.12	./arl-s/sof-arl-s.ri -> intel-signed/sof-arl-s.ri
+sof-ipc4-v2.12	./arl/community/sof-arl.ri -> ../../mtl/community/sof-mtl.ri
+sof-ipc4-v2.12	./arl/intel-signed/sof-arl.ri -> ../../mtl/intel-signed/sof-mtl.ri
+sof-ipc4-v2.12	./arl/sof-arl.ri -> intel-signed/sof-arl.ri
+sof-ipc4-v2.12	./ehl/community/sof-ehl.ri -> ../../tgl/community/sof-tgl.ri
+sof-ipc4-v2.12	./lnl/sof-lnl.ri -> intel-signed/sof-lnl.ri
+sof-ipc4-v2.12	./mtl/sof-mtl.ri -> intel-signed/sof-mtl.ri
+sof-ipc4-v2.12	./rpl-s/community/sof-rpl-s.ri -> ../../tgl-h/community/sof-tgl-h.ri
+sof-ipc4-v2.12	./rpl-s/sof-rpl-s.ri -> intel-signed/sof-rpl-s.ri
+sof-ipc4-v2.12	./rpl/community/sof-rpl.ri -> ../../tgl/community/sof-tgl.ri
+sof-ipc4-v2.12	./rpl/sof-rpl.ri -> intel-signed/sof-rpl.ri
+sof-ipc4-v2.12	./tgl-h/sof-tgl-h.ri -> intel-signed/sof-tgl-h.ri
+sof-ipc4-v2.12	./tgl/sof-tgl.ri -> intel-signed/sof-tgl.ri
+sof-v2.2	./community/sof-adl-n.ri -> sof-tgl.ri
+sof-v2.2	./community/sof-adl-s.ri -> sof-tgl-h.ri
+sof-v2.2	./community/sof-adl.ri -> sof-tgl.ri
+sof-v2.2	./community/sof-cfl.ri -> sof-cnl.ri
+sof-v2.2	./community/sof-cml.ri -> sof-cnl.ri
+sof-v2.2	./community/sof-ehl.ri -> sof-tgl.ri
+sof-v2.2	./community/sof-glk.ri -> sof-apl.ri
+sof-v2.2	./community/sof-rpl-s.ri -> sof-tgl-h.ri
+sof-v2.2	./community/sof-rpl.ri -> sof-tgl.ri
+sof-v2.2	./intel-signed/sof-cfl.ri -> sof-cnl.ri
+sof-v2.2	./intel-signed/sof-cml.ri -> sof-cnl.ri
+sof-v2.2	./intel-signed/sof-glk.ri -> sof-apl.ri
+sof-v2.2	./intel-signed/sof-rpl-s.ri -> sof-adl-s.ri
+sof-v2.2	./intel-signed/sof-rpl.ri -> sof-adl.ri
+sof-v2.2	./sof-adl-n.ldc -> sof-tgl.ldc
+sof-v2.2	./sof-adl-n.ri -> intel-signed/sof-adl-n.ri
+sof-v2.2	./sof-adl-s.ldc -> sof-tgl-h.ldc
+sof-v2.2	./sof-adl-s.ri -> intel-signed/sof-adl-s.ri
+sof-v2.2	./sof-adl.ldc -> sof-tgl.ldc
+sof-v2.2	./sof-adl.ri -> intel-signed/sof-adl.ri
+sof-v2.2	./sof-apl.ri -> intel-signed/sof-apl.ri
+sof-v2.2	./sof-cfl.ldc -> sof-cnl.ldc
+sof-v2.2	./sof-cfl.ri -> intel-signed/sof-cfl.ri
+sof-v2.2	./sof-cml.ldc -> sof-cnl.ldc
+sof-v2.2	./sof-cml.ri -> intel-signed/sof-cml.ri
+sof-v2.2	./sof-cnl.ri -> intel-signed/sof-cnl.ri
+sof-v2.2	./sof-ehl.ldc -> sof-tgl.ldc
+sof-v2.2	./sof-ehl.ri -> intel-signed/sof-ehl.ri
+sof-v2.2	./sof-glk.ldc -> sof-apl.ldc
+sof-v2.2	./sof-glk.ri -> intel-signed/sof-glk.ri
+sof-v2.2	./sof-icl.ri -> intel-signed/sof-icl.ri
+sof-v2.2	./sof-jsl.ri -> intel-signed/sof-jsl.ri
+sof-v2.2	./sof-rpl-s.ldc -> sof-tgl-h.ldc
+sof-v2.2	./sof-rpl-s.ri -> intel-signed/sof-rpl-s.ri
+sof-v2.2	./sof-rpl.ldc -> sof-tgl.ldc
+sof-v2.2	./sof-rpl.ri -> intel-signed/sof-rpl.ri
+sof-v2.2	./sof-tgl-h.ri -> intel-signed/sof-tgl-h.ri
+sof-v2.2	./sof-tgl.ri -> intel-signed/sof-tgl.ri

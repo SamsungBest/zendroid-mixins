@@ -1,0 +1,39 @@
+{
+  "release": "v2025.01.1",
+  "url": "https://github.com/thesofproject/sof-bin/releases/download/v2025.01.1/sof-bin-2025.01.1.tar.gz",
+  "archive_sha256": "a36210d9c245e81b0d9674d6b27d1fd4122968cf925aefc55b486d3650f88323",
+  "files": [
+    {
+      "archive_member": "sof-bin-2025.01.1/sof-ipc4/mtl/intel-signed/sof-mtl.ri",
+      "staged_path": "firmware/intel/sof-ipc4/mtl/sof-mtl.ri",
+      "bytes": 1002132,
+      "sha256": "55a844c976c06ff6371ea81a44cab2558f0d607726888319b33a00ff59652197"
+    },
+    {
+      "archive_member": "sof-bin-2025.01.1/sof-ipc4-tplg/sof-mtl-rt713-l0-rt1318-l1-rt1713-l3.tplg",
+      "staged_path": "firmware/intel/sof-ace-tplg/sof-mtl-rt713-l0-rt1318-l1-rt1713-l3.tplg",
+      "bytes": 65586,
+      "sha256": "ce6404a62c4abfce5443b6aa508084da2db96f6c5b997e269bcd7ae994042ba2"
+    },
+    {
+      "archive_member": "sof-bin-2025.01.1/LICENCE.Intel",
+      "staged_path": "LICENCE.Intel",
+      "bytes": 52982,
+      "sha256": "80169325f69cf8288ff225b590ca4bf2e8e2a15759076616fae0bfe2610427c9"
+    },
+    {
+      "archive_member": "sof-bin-2025.01.1/manifest.txt",
+      "staged_path": "upstream-manifest.txt",
+      "bytes": 23346,
+      "sha256": "acb099efa80ebf01b4afae44f77c8033b834c7df510bdead6bc6c3300c824e42"
+    },
+    {
+      "archive_member": "sof-bin-2025.01.1/README.Intel",
+      "staged_path": "README.Intel",
+      "bytes": 1452,
+      "sha256": "6836119d460f318db0861b6317d7aafb9990f6615f20f0a3c6fcb40ff78e5c5a"
+    }
+  ],
+  "mtl_external_libraries_in_package": [],
+  "status": "Version-controlled firmware and topology for the pvhk4 device-specific mixin; SHA256 verified on 2026-11-15. Runtime validation remains as documented in the device investigation records."
+}

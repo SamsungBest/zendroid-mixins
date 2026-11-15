@@ -1,0 +1,11 @@
+# vendor and vendor_dlkm are mounted before post-fs.
+service pvhk4_audio_modules /vendor/bin/load_sof_audio.sh
+    class core
+    user root
+    group root
+    capabilities SYS_MODULE
+    disabled
+    oneshot
+
+on post-fs
+    start pvhk4_audio_modules

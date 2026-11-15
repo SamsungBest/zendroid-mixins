@@ -2,6 +2,11 @@
 {{ref_target}}.mk: {{target}}.mk
 
 [devicefiles]
+firmware: "PVHK4 SOF firmware and topology"
+PROVENANCE.json: "SOF firmware source and hashes"
+LICENCE.Intel: "SOF firmware license"
+README.Intel: "SOF upstream redistribution notes"
+upstream-manifest.txt: "SOF upstream firmware manifest"
 pvhk4_diffconfig: "PVHK4 hardware-specific kernel configuration"
 bldr_utils.img: "fastboot image is used when bldr partsize is 0"
 compatibility_matrix.xml: "add compatibility for ota verify"
