@@ -1,0 +1,8 @@
+<compatibility-matrix version="1.0" type="device">
+    <system-sdk>
+        <version>35</version>
+    </system-sdk>
+    <vendor-ndk>
+        <version>35</version>
+    </vendor-ndk>
+</compatibility-matrix>
