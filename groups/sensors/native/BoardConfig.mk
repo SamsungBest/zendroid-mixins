@@ -1,0 +1,2 @@
+BOARD_SEPOLICY_DIRS += $(INTEL_PATH_SEPOLICY)/sensors/native
+KERNEL_DIFFCONFIG += $(TARGET_DEVICE_DIR)/sensors_diffconfig

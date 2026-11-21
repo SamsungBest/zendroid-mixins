@@ -1,0 +1,20 @@
+# Apply the IIO labels to newly discovered nodes on every product.
+/sys/devices/*/iio:device* name 0444 root root no_fnm_pathname
+# libiio configures one complete motion scan, then reads /dev/iio:deviceN.
+/dev/iio:device* 0660 system system
+/sys/devices/*/iio:device* in_accel_hysteresis 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* in_anglvel_hysteresis 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* in_accel_sampling_frequency 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* in_anglvel_sampling_frequency 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* sampling_frequency 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_accel_x_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_accel_y_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_accel_z_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_anglvel_x_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_anglvel_y_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_anglvel_z_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* scan_elements/in_timestamp_en 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* current_timestamp_clock 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* buffer/enable 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* buffer/length 0660 system system no_fnm_pathname
+/sys/devices/*/iio:device* buffer/watermark 0660 system system no_fnm_pathname

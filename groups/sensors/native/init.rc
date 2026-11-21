@@ -1,0 +1,10 @@
+service vendor.sensors-load /vendor/bin/load_sensor_modules.sh
+    user system
+    group system
+    capabilities SYS_MODULE
+    disabled
+    oneshot
+
+on post-fs-data
+    exec_start vendor.sensors-load
+    start vendor.sensors-default
