@@ -1,2 +1,1 @@
-[extrafiles]
-auto_hal.in: "auto thermal daemon enable/disable script"
+# thermal-daemon: nothing to copy, keep this file non-empty for mixin-update

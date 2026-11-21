@@ -1,1 +1,1 @@
-AUTO_IN += $(TARGET_DEVICE_DIR)/{{_extra_dir}}/auto_hal.in
+# Native Thermal HAL does not use automatic host/VM detection.

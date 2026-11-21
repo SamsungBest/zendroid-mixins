@@ -1,0 +1,2 @@
+# Package long-term budget only. The HAL reads the firmware value before use.
+/sys/devices/virtual/powercap/intel-rapl/intel-rapl:* constraint_0_power_limit_uw 0660 system system
