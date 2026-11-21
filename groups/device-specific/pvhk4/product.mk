@@ -90,3 +90,8 @@ PRODUCT_COPY_FILES += \
 #PRODUCT_COPY_FILES += device/intel/civ/host/vm-manager-binaries/vm-manager.deb:$(PRODUCT_OUT)/scripts/vm-manager.deb
 
 PRODUCT_VENDOR_PROPERTIES += media.c2.hal.selection=aidl
+
+# Confirmed local IIO devices on Latitude 7350; accel/compass come from tablet_core_hardware.xml.
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.sensor.gyroscope.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.gyroscope.xml \
+    frameworks/native/data/etc/android.hardware.sensor.light.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.light.xml

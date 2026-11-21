@@ -11,19 +11,6 @@ on boot
 # Update dm-verity state and set partition.*.verified properties.
     verity_update_state
 
-on post-fs
-    #Accelerometer: X & Z inverted
-    setprop ro.vendor.iio.accel.x.opt_scale    -1
-    setprop ro.vendor.iio.accel.z.opt_scale    -1
-
-    #Gyro: X & Z inverted
-    setprop ro.vendor.iio.anglvel.x.opt_scale  -1
-    setprop ro.vendor.iio.anglvel.z.opt_scale  -1
-
-    #Magnetometer: X & Z inverted
-    setprop ro.vendor.iio.magn.x.opt_scale    -1
-    setprop ro.vendor.iio.magn.z.opt_scale    -1
-
 on boot
     write /sys/class/gpio/export 444
     write /sys/class/gpio/gpio444/direction out
@@ -48,3 +35,10 @@ on post-fs
 on post-fs-data
     exec - system system -- /vendor/bin/set_soc_prop.sh
     setprop ro.soc.model ${vendor.cpu.model_name}
+
+# Latitude 7350: align acceleration signs with the panel. X fixes the two
+# portrait orientations; Y/Z retain the verified landscape and face-up signs.
+on post-fs
+    setprop ro.vendor.iio.mount.accel -1,0,0,0,-1,0,0,0,-1
+    setprop ro.vendor.iio.mount.gyro  1,0,0,0,-1,0,0,0,-1
+    setprop ro.vendor.iio.mount.mag   1,0,0,0,-1,0,0,0,-1

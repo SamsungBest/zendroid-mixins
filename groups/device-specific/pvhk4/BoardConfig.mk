@@ -46,7 +46,7 @@ BOARD_SEPOLICY_DIRS += $(INTEL_PATH_SEPOLICY)/bxt_usb
 # i915_async
 BOARD_SEPOLICY_DIRS += $(INTEL_PATH_SEPOLICY)/i915_async
 
-#add vendor property
+# add vendor property
 BOARD_SEPOLICY_DIRS += device/intel/sepolicy/vendor/
 
 TARGET_USES_HWC2 := true
