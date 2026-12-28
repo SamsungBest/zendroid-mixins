@@ -6,3 +6,4 @@ enable_guc = true
 acrn-guest = false
 opencl_sepolicy = true
 use_vulkan = true
+frame_rate_override = false
