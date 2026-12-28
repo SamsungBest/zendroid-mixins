@@ -9,6 +9,11 @@ endif
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal.conf
 
+# Add support for dynamic query of product & CPU & platform name
+PRODUCT_COPY_FILES += \
+    device/intel/common/hw_id/set_hw_id.sh:$(TARGET_COPY_OUT_VENDOR)/bin/set_hw_id.sh \
+    device/intel/common/hw_id/zendroid-device.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/zendroid-device.prop
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init.recovery.rc:root/init.recovery.$(TARGET_PRODUCT).rc \
 {{#treble}}
@@ -22,7 +27,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += vndservicemanager
 
-PRODUCT_PACKAGES += SystemUpdaterSample
 
 # AVF (Android Virtualization Framework) - configurable via ENABLE_AVF (default: enabled).
 # Mutually exclusive with Trusty (TARGET_USE_TRUSTY); enable only one on a given build.
@@ -90,7 +94,6 @@ PRODUCT_COPY_FILES += vendor/intel/fw/trusty-release-binaries/rpmb_dev:$(PRODUCT
 PRODUCT_COPY_FILES += $(LOCAL_PATH)/wakeup.py:$(PRODUCT_OUT)/scripts/wakeup.py
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(TARGET_DEVICE_DIR)/firmware,$(TARGET_COPY_OUT_VENDOR)/firmware)
-#PRODUCT_COPY_FILES += device/intel/civ/host/vm-manager-binaries/vm-manager.deb:$(PRODUCT_OUT)/scripts/vm-manager.deb
 
 PRODUCT_VENDOR_PROPERTIES += media.c2.hal.selection=aidl
 

@@ -35,6 +35,8 @@ on post-fs
 on post-fs-data
     exec - system system -- /vendor/bin/set_soc_prop.sh
     setprop ro.soc.model ${vendor.cpu.model_name}
+    setprop ro.soc.manufacturer ${vendor.cpu.manufacturer:-unknown}
+    exec - system system -- /vendor/bin/set_hw_id.sh
 
 # Latitude 7350: align acceleration signs with the panel. X fixes the two
 # portrait orientations; Y/Z retain the verified landscape and face-up signs.

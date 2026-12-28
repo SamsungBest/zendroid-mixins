@@ -188,6 +188,9 @@
          will prevent the system from entering a low power state until the dream ends. -->
     <bool name="config_dreamsSupported">true</bool>
 
+    <!-- Add privileges for NEXUS LAUNCHER -->
+    <string name="config_recentsComponentName" translatable="false">com.google.android.apps.nexuslauncher/com.android.quickstep.RecentsActivity</string>
+
     <!-- Arbitrary max 8 users. -->
     <integer name="config_multiuserMaximumUsers">8</integer>
 
@@ -198,4 +201,6 @@
         <item>bugreport</item>
         <item>users</item>
     </string-array>
+
+    <bool name="config_respectAppOrientationOnDefaultDisplay">true</bool>
 </resources>

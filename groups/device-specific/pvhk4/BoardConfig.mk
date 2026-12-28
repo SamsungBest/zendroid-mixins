@@ -47,6 +47,9 @@ BOARD_SEPOLICY_DIRS += $(INTEL_PATH_SEPOLICY)/i915_async
 # add vendor property
 BOARD_SEPOLICY_DIRS += device/intel/sepolicy/vendor/
 
+#add hwid policy
+BOARD_SEPOLICY_DIRS += $(INTEL_PATH_SEPOLICY)/hw_id
+
 TARGET_USES_HWC2 := true
 BOARD_USES_GENERIC_AUDIO := false
 

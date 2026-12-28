@@ -50,11 +50,17 @@ VENDOR_SECURITY_PATCH = $(PLATFORM_SECURITY_PATCH)
 _board_config_mk := $(shell find $(dir $(current_product_makefile)) -maxdepth 2 -name BoardConfig.mk)
 #TARGET_DEVICE_DIR := $(shell dirname $(_board_config_mk))
 TARGET_DEVICE := $(shell basename $(TARGET_DEVICE_DIR))
+TARGET_BOOTLOADER_BOARD_NAME := 0PVHK4
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
+$(call inherit-product, vendor/google/gapps/gapps.mk)
+$(call inherit-product, vendor/google/gapps/pixel_launcher.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/window_extensions.mk)
+
+# Do not ship Intel bring-up/test applications in the product image.
+PRODUCT_PACKAGES := $(filter-out MultiCameraApp SystemUpdaterSample,$(PRODUCT_PACKAGES))
 
 PRODUCT_NAME := {{target}}
 PRODUCT_DEVICE := {{target}}
@@ -70,7 +76,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 
 
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.soc.manufacturer=$(PRODUCT_MANUFACTURER)
+    ro.config.notification_sound=pixiedust.ogg
 
 SELINUX_IGNORE_NEVERALLOWS := true
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
