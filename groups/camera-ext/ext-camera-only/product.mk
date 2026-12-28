@@ -11,4 +11,8 @@ PRODUCT_PACKAGES += android.hardware.camera.provider-V1-external-service
 # Only include test apps in eng or userdebug builds.
 #PRODUCT_PACKAGES_DEBUG += TestingCamera
 
+# MultiCameraApp is an Intel bring-up/test application. Do not ship it on
+# pvhk4; other products using this camera mixin keep it.
+ifneq ($(TARGET_PRODUCT),pvhk4)
 PRODUCT_PACKAGES += MultiCameraApp
+endif
