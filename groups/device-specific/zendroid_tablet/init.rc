@@ -43,9 +43,19 @@ on post-fs
     insmod /vendor/lib/modules/usbnet.ko
     insmod /vendor/lib/modules/asix.ko
     insmod /vendor/lib/modules/r8152.ko
-    insmod /vendor/lib/modules/r8169.ko
 
 on post-fs-data
     exec - system system -- /vendor/bin/set_soc_prop.sh
     setprop ro.soc.model ${vendor.cpu.model_name}
+    setprop ro.soc.manufacturer ${vendor.cpu.manufacturer:-unknown}
     exec - system system -- /vendor/bin/set_hw_id.sh
+
+service vendor.legacy-acpi-modules /vendor/bin/load_legacy_acpi_modules.sh tablet
+    user system
+    group system
+    capabilities SYS_MODULE
+    disabled
+    oneshot
+
+on early-boot
+    exec_start vendor.legacy-acpi-modules

@@ -4,13 +4,17 @@ ifneq ($(TARGET_BUILD_VARIANT),user)
 PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 endif
 
+# Load appropriate drivers for specific older platform when startup
+PRODUCT_COPY_FILES += \
+    device/intel/common/load_modules/load_legacy_acpi_modules.sh:$(TARGET_COPY_OUT_VENDOR)/bin/load_legacy_acpi_modules.sh
 
 # Per-product Thermal HAL configuration. The HAL reads this once at
 # startup; the same image path is used by every product.
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal.conf
 PRODUCT_COPY_FILES += \
-    device/intel/common/hw_id/set_hw_id.sh:$(TARGET_COPY_OUT_VENDOR)/bin/set_hw_id.sh
+    device/intel/common/hw_id/set_hw_id.sh:$(TARGET_COPY_OUT_VENDOR)/bin/set_hw_id.sh \
+    device/intel/common/hw_id/zendroid-device.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/zendroid-device.prop
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init.recovery.rc:root/init.recovery.$(TARGET_PRODUCT).rc \
 {{#treble}}
@@ -90,6 +94,5 @@ PRODUCT_COPY_FILES += device/intel/common/host_scripts/guest_time_keeping.sh:$(P
 PRODUCT_COPY_FILES += device/intel/common/host_scripts/start_flash_usb.sh:$(PRODUCT_OUT)/scripts/start_flash_usb.sh
 PRODUCT_COPY_FILES += vendor/intel/fw/trusty-release-binaries/rpmb_dev:$(PRODUCT_OUT)/scripts/rpmb_dev
 PRODUCT_COPY_FILES += $(LOCAL_PATH)/wakeup.py:$(PRODUCT_OUT)/scripts/wakeup.py
-#PRODUCT_COPY_FILES += device/intel/civ/host/vm-manager-binaries/vm-manager.deb:$(PRODUCT_OUT)/scripts/vm-manager.deb
 
 PRODUCT_VENDOR_PROPERTIES += media.c2.hal.selection=aidl

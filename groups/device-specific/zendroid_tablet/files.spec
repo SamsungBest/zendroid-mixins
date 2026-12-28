@@ -2,6 +2,7 @@
 {{ref_target}}.mk: {{target}}.mk
 
 [devicefiles]
+zendroid_tablet_diffconfig: "Device kernel configuration fragment"
 thermal.conf: "per-product thermal HAL configuration"
 bldr_utils.img: "fastboot image is used when bldr partsize is 0"
 compatibility_matrix.xml: "add compatibility for ota verify"

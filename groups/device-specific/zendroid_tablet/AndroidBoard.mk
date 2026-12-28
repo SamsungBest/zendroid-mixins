@@ -1,7 +1,10 @@
 KERNEL_VIRT_DIFFCONFIG = $(wildcard $(KERNEL_CONFIG_PATH)/virt_diffconfig)
 KERNEL_DIFFCONFIG += $(KERNEL_VIRT_DIFFCONFIG)
-KERNEL_CAAS_DIFFCONFIG = $(wildcard $(KERNEL_CONFIG_PATH)/caas_diffconfig)
-KERNEL_DIFFCONFIG += $(KERNEL_CAAS_DIFFCONFIG)
+KERNEL_DEVICE_DIFFCONFIG := $(TARGET_DEVICE_DIR)/zendroid_tablet_diffconfig
+KERNEL_DIFFCONFIG += $(KERNEL_DEVICE_DIFFCONFIG)
+
+# Track the device fragment because the base .config rule is declared above.
+$(KERNEL_CONFIG): $(KERNEL_DEVICE_DIFFCONFIG)
 
 # AVF Layer 1 (kernel-level gating). When ENABLE_AVF=false, append a diffconfig
 # that unsets CONFIG_KVM so the built kernel has no /dev/kvm and cannot launch

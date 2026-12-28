@@ -200,4 +200,6 @@
         <item>bugreport</item>
         <item>users</item>
     </string-array>
+
+    <bool name="config_respectAppOrientationOnDefaultDisplay">true</bool>
 </resources>
