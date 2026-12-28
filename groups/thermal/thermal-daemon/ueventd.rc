@@ -1,2 +1,3 @@
 # Package long-term budget only. The HAL reads the firmware value before use.
 /sys/devices/virtual/powercap/intel-rapl/intel-rapl:* constraint_0_power_limit_uw 0660 system system
+/sys/devices/system/cpu/cpufreq/policy* scaling_max_freq 0660 root system

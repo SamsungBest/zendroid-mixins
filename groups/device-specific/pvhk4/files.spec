@@ -2,6 +2,7 @@
 {{ref_target}}.mk: {{target}}.mk
 
 [devicefiles]
+thermal.conf: "per-product thermal HAL configuration"
 firmware: "PVHK4 SOF firmware and topology"
 PROVENANCE.json: "SOF firmware source and hashes"
 LICENCE.Intel: "SOF firmware license"
@@ -31,7 +32,6 @@ auto_switch_pt_usb_vms.sh:"script for switching usb_vms"
 guest_pm_control:" Guest PM control"
 findall.py: "Find script"
 thermald.service: "thermald service"
-intel-thermal-conf.xml: "Configuration file"
 qmp_events_handler.sh: "Event handler"
 setup_audio_host.sh: "scripts for host audio"
 wakeup.py: "guest wakeup from vinput-manager"

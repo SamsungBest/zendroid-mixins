@@ -2,6 +2,7 @@
 {{ref_target}}.mk: {{target}}.mk
 
 [devicefiles]
+thermal.conf: "per-product thermal HAL configuration"
 bldr_utils.img: "fastboot image is used when bldr partsize is 0"
 compatibility_matrix.xml: "add compatibility for ota verify"
 flash_cmd.sh: "ELK mode flash tool"
@@ -25,7 +26,6 @@ auto_switch_pt_usb_vms.sh:"script for switching usb_vms"
 guest_pm_control:" Guest PM control"
 findall.py: "Find script"
 thermald.service: "thermald service"
-intel-thermal-conf.xml: "Configuration file"
 qmp_events_handler.sh: "Event handler"
 setup_audio_host.sh: "scripts for host audio"
 wakeup.py: "guest wakeup from vinput-manager"
