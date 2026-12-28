@@ -1,6 +1,6 @@
 [defaults]
 target = hp_89c3
-ref_target = caas
+ref_target = hp_89c3
 ota-update = false
 
 [mixinfo]

@@ -9,6 +9,11 @@ endif
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/thermal.conf
 
+# Add support for dynamic query of product & CPU & platform name
+PRODUCT_COPY_FILES += \
+    device/intel/common/hw_id/set_hw_id.sh:$(TARGET_COPY_OUT_VENDOR)/bin/set_hw_id.sh \
+    device/intel/common/hw_id/zendroid-device.prop:$(TARGET_COPY_OUT_PRODUCT)/etc/zendroid-device.prop
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init.recovery.rc:root/init.recovery.$(TARGET_PRODUCT).rc \
 {{#treble}}
@@ -66,6 +71,8 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.managed_users.xml:vendor/etc/permissions/android.software.managed_users.xml \
     frameworks/native/data/etc/android.software.secure_lock_screen.xml:vendor/etc/permissions/android.software.secure_lock_screen.xml
 
+PRODUCT_PACKAGES += toolbox_vendor
+
 # Suppress features not supported on this product
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/permissions/caas_feature_overrides.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/caas_feature_overrides.xml
@@ -89,6 +96,18 @@ PRODUCT_COPY_FILES += device/intel/common/host_scripts/guest_time_keeping.sh:$(P
 PRODUCT_COPY_FILES += device/intel/common/host_scripts/start_flash_usb.sh:$(PRODUCT_OUT)/scripts/start_flash_usb.sh
 PRODUCT_COPY_FILES += vendor/intel/fw/trusty-release-binaries/rpmb_dev:$(PRODUCT_OUT)/scripts/rpmb_dev
 PRODUCT_COPY_FILES += $(LOCAL_PATH)/wakeup.py:$(PRODUCT_OUT)/scripts/wakeup.py
-#PRODUCT_COPY_FILES += device/intel/civ/host/vm-manager-binaries/vm-manager.deb:$(PRODUCT_OUT)/scripts/vm-manager.deb
+
+# added 89c3 necessary audio packages
+PRODUCT_COPY_FILES += $(LOCAL_PATH)/load_hp_hda.sh:$(TARGET_COPY_OUT_VENDOR)/bin/load_hp_hda.sh
+hp_cs35l41_src := vendor/linux/firmware/cirrus
+hp_cs35l41_dst := $(TARGET_COPY_OUT_VENDOR)/firmware/cirrus
+hp_cs35l41_name := cs35l41-dsp1-spk-prot-103c89c3
+PRODUCT_COPY_FILES += \
+	$(hp_cs35l41_src)/cs35l41/v6.61.1/halo_cspl_RAM_revB2_29.63.1.wmfw:$(hp_cs35l41_dst)/$(hp_cs35l41_name).wmfw \
+	$(hp_cs35l41_src)/$(hp_cs35l41_name)-r0.bin:$(hp_cs35l41_dst)/$(hp_cs35l41_name)-r0.bin \
+	$(hp_cs35l41_src)/$(hp_cs35l41_name)-r1.bin:$(hp_cs35l41_dst)/$(hp_cs35l41_name)-r1.bin \
+	$(hp_cs35l41_src)/$(hp_cs35l41_name)-r0.bin:$(hp_cs35l41_dst)/$(hp_cs35l41_name)-l0.bin \
+	$(hp_cs35l41_src)/$(hp_cs35l41_name)-r1.bin:$(hp_cs35l41_dst)/$(hp_cs35l41_name)-l1.bin
+
 
 PRODUCT_VENDOR_PROPERTIES += media.c2.hal.selection=aidl

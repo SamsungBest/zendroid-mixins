@@ -48,3 +48,16 @@ on post-fs
 on post-fs-data
     exec - system system -- /vendor/bin/set_soc_prop.sh
     setprop ro.soc.model ${vendor.cpu.model_name}
+    setprop ro.soc.manufacturer ${vendor.cpu.manufacturer:-unknown}
+    exec - system system -- /vendor/bin/set_hw_id.sh
+
+service hp_89c3_audio_modules /vendor/bin/load_hp_hda.sh
+    class core
+    user root
+    group root
+    capabilities SYS_MODULE
+    disabled
+    oneshot
+
+on post-fs
+    exec_start hp_89c3_audio_modules

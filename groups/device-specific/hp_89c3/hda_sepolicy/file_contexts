@@ -1,0 +1,2 @@
+
+/vendor/bin/load_hp_hda\.sh u:object_r:load_modules_exec:s0

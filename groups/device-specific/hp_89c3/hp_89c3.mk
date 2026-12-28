@@ -54,6 +54,7 @@ TARGET_DEVICE := $(shell basename $(TARGET_DEVICE_DIR))
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
+$(call inherit-product, vendor/google/gapps/gapps.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/window_extensions.mk)
 
 PRODUCT_NAME := {{target}}
@@ -67,10 +68,6 @@ PRODUCT_AAPT_PREF_CONFIG := mdpi
 
 PRODUCT_VENDOR_PROPERTIES += \
     graphics.gpu.profiler.support=true
-
-
-PRODUCT_VENDOR_PROPERTIES += \
-    ro.soc.manufacturer=$(PRODUCT_MANUFACTURER)
 
 SELINUX_IGNORE_NEVERALLOWS := true
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
