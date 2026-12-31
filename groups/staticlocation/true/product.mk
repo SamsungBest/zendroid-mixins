@@ -9,6 +9,7 @@ PRODUCT_PACKAGES += \
 # SELinux policy
 PRODUCT_PACKAGES += \
     vendor_hal_location_sepolicy
+{{#test_app}}
 
 # Location control test app prebuilt (privileged; lands in /system/priv-app)
 PRODUCT_PACKAGES += \
@@ -20,3 +21,4 @@ PRODUCT_PACKAGES += \
 # signature|privileged permissions unless an allowlist XML is present here.
 PRODUCT_COPY_FILES += \
     vendor/intel/external/apps/LocationControlTest/privapp-permissions-com.android.locationcontroltest.xml:system/etc/permissions/privapp-permissions-com.android.locationcontroltest.xml
+{{/test_app}}
