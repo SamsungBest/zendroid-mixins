@@ -111,7 +111,8 @@ KERNEL_MAKE_OPTIONS = \
 
 KERNEL_MAKE_OPTIONS += \
     EXTRA_FW="$(_EXTRA_FW_)" \
-    EXTRA_FW_DIR="$(abspath $(PRODUCT_OUT)/vendor/firmware)"
+    EXTRA_FW_DIR="$(abspath $(PRODUCT_OUT)/vendor/firmware)" \
+    PAHOLE=/dev/null
 
 KERNEL_MAKE_OPTIONS += \
     LLVM=1 \
