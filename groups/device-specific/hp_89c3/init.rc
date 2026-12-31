@@ -61,3 +61,5 @@ service hp_89c3_audio_modules /vendor/bin/load_hp_hda.sh
 
 on post-fs
     exec_start hp_89c3_audio_modules
+    # The HDA codec probe continues after modprobe returns.
+    wait /proc/asound/PCH/pcm0p 15
